@@ -18,7 +18,6 @@ Run on ~18 months of daily volume data:
 
 - Strong weekly seasonality (Monday–Friday spikes, weekend trough) captured cleanly by Prophet's defaults
 - Quarterly component (`fourier_order=15`) meaningfully improved fit on months with mid-quarter volume swings
-- US holiday suppression reduced overforecast on major holidays from ~30% error to near-zero
 - MAPE computed against training history; model monitored against a rolling 90-day holdout before being used for planning
 
 ## What I learned
